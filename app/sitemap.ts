@@ -12,7 +12,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/services/debris-removal",
     "/services/tree-trimming",
     "/services/seasonal-cleanups",
-    "/services/snow-removal",
     "/services/general-yard-care",
     "/service-areas",
     "/contact",

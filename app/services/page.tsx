@@ -5,7 +5,6 @@ import {
   Trash2,
   TreeDeciduous,
   Leaf,
-  Snowflake,
   Wrench,
   ArrowRight,
   Phone,
@@ -15,7 +14,7 @@ import ScrollReveal from "@/components/ui/ScrollReveal";
 export const metadata: Metadata = {
   title: "Services — Patriot Lawn Care | Superior, WI",
   description:
-    "Owner-operated lawn care in Superior, WI: weekly mowing, debris removal, small tree trimming, seasonal cleanups, snow removal, and general yard work. Call (715) 817-6026.",
+    "Owner-operated lawn care in Superior, WI: weekly mowing, debris removal, small tree trimming, seasonal cleanups, and general yard work. Call (715) 817-6026.",
 };
 
 const services = [
@@ -24,42 +23,35 @@ const services = [
     title: "Lawn Care",
     desc: "Weekly or bi-weekly mowing, trimming, edging, and clean blow-off. Sharp stripes every visit.",
     href: "/services/lawn-care",
-    image: "https://images.unsplash.com/photo-1601551818017-8b34a82ef4dd?w=1200&q=85",
+    image: "/photos/lawn-aerial-mowing.jpg",
   },
   {
     icon: Trash2,
     title: "Debris Removal",
     desc: "Branches, storm drop, leaves, old project materials — hauled off fast. Per-load pricing.",
     href: "/services/debris-removal",
-    image: "https://images.unsplash.com/photo-1542838132-92c53300491e?w=1200&q=85",
+    image: "/photos/lawn-autumn-rake.jpg",
   },
   {
     icon: TreeDeciduous,
     title: "Small Tree Trimming",
     desc: "Small trees and shrubs trimmed clean. Canopies shaped, dead wood removed, mess hauled.",
     href: "/services/tree-trimming",
-    image: "https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?w=1200&q=85",
+    image: "/photos/lawn-manicured-residential.jpg",
   },
   {
     icon: Leaf,
     title: "Seasonal Cleanups",
     desc: "Spring wake-ups and fall leaf haul-outs. Full yard reset in a single visit.",
     href: "/services/seasonal-cleanups",
-    image: "https://images.unsplash.com/photo-1634316888962-75074307f81c?w=1200&q=85",
-  },
-  {
-    icon: Snowflake,
-    title: "Snow Removal",
-    desc: "Reliable driveway and walkway clearing after Superior snow events. Priority early-morning route.",
-    href: "/services/snow-removal",
-    image: "https://images.unsplash.com/photo-1612892483236-52d32a0e0ac1?w=1200&q=85",
+    image: "/photos/lawn-autumn-rake.jpg",
   },
   {
     icon: Wrench,
     title: "General Yard Care",
     desc: "Odd jobs, light hauling, touch-ups, one-off tasks. The stuff you've been meaning to get to.",
     href: "/services/general-yard-care",
-    image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1200&q=85",
+    image: "/photos/lawn-with-mower.jpg",
   },
 ];
 
@@ -114,13 +106,13 @@ export default function ServicesPage() {
                 backgroundClip: "text",
               }}
             >
-              Six services.
+              Five services.
             </span>
             <br />
-            Every season handled.
+            Every yard handled.
           </h1>
           <p style={{ fontSize: 18, color: "#A4ADBE", maxWidth: 620, lineHeight: 1.6 }}>
-            From weekly mowing to snow removal, debris haul-outs to small tree work —
+            From weekly mowing to debris haul-outs, small tree trimming to seasonal cleanups —
             Patriot Lawn Care covers what your Superior property actually needs.
           </p>
         </div>

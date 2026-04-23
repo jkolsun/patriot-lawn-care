@@ -8,20 +8,17 @@ import {
   Trash2,
   TreeDeciduous,
   Leaf,
-  Snowflake,
   Wrench,
   ArrowRight,
   Phone,
   Star,
   MapPin,
   Check,
-  Award,
-  Users,
-  Heart,
   Clock,
   DollarSign,
-  Sparkles,
   Shield,
+  Heart,
+  Award,
 } from "lucide-react";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 
@@ -49,12 +46,6 @@ const services = [
     title: "Seasonal Cleanups",
     desc: "Spring wake-ups and fall leaf haul-outs. Your yard prepped and protected through every Wisconsin season.",
     href: "/services/seasonal-cleanups",
-  },
-  {
-    icon: Snowflake,
-    title: "Snow Removal",
-    desc: "Driveway and walkway clearing after Superior snow events. Reliable early-morning service.",
-    href: "/services/snow-removal",
   },
   {
     icon: Wrench,
@@ -97,10 +88,102 @@ const process = [
 export default function HomeClient() {
   return (
     <>
+      {/* ============ MOBILE OPTIMIZATIONS ============ */}
+      <style>{`
+        @media (max-width: 768px) {
+          /* Hero: compact, centered, no wasted space */
+          .hm-hero { min-height: 88vh !important; align-items: center !important; }
+          .hm-hero-inner { padding: 96px 20px 56px !important; text-align: center !important; }
+          .hm-hero-copy { max-width: 100% !important; text-align: center !important; margin: 0 auto !important; }
+          .hm-hero-copy h1 { font-size: clamp(36px, 9.5vw, 54px) !important; margin-bottom: 18px !important; }
+          .hm-hero-copy .hm-type { justify-content: center; min-height: 26px !important; font-size: 16px !important; margin-bottom: 14px !important; }
+          .hm-hero-copy p { font-size: 15px !important; margin: 0 auto 28px !important; max-width: 38ch !important; }
+          .hm-hero-tag { margin-bottom: 20px !important; font-size: 10.5px !important; padding: 6px 12px !important; letter-spacing: 0.18em !important; align-self: center !important; }
+          .hm-hero-tag-wrap { display: flex; justify-content: center; margin-bottom: 20px; }
+          .hm-hero-ctas { justify-content: center !important; gap: 10px !important; width: 100%; }
+          .hm-hero-ctas > * { flex: 1 1 42%; min-width: 0 !important; justify-content: center !important; padding: 13px 14px !important; font-size: 13.5px !important; }
+          .hm-hero-stats { grid-template-columns: repeat(3, 1fr) !important; gap: 10px !important; margin-top: 36px !important; padding-top: 24px !important; }
+          .hm-hero-stats .stat-n { font-size: 22px !important; }
+          .hm-hero-stats .stat-l { font-size: 10px !important; }
+
+          /* Section paddings — tight on mobile */
+          section.section { padding: 56px 0 !important; }
+          .container { padding: 0 18px !important; }
+
+          /* Services grid — stacked cards */
+          .services-grid { grid-template-columns: 1fr !important; gap: 12px !important; }
+          .service-card { padding: 22px !important; }
+          .service-card h3 { font-size: 20px !important; }
+
+          /* Section headers centered */
+          .hm-sec-head { text-align: center; }
+          .hm-sec-head h2 { font-size: clamp(28px, 8vw, 40px) !important; }
+          .hm-sec-head p { font-size: 15px !important; max-width: 42ch; margin: 0 auto !important; }
+          .hm-sec-head .eyebrow { justify-content: center; }
+
+          /* About + feature split sections -> stacked, centered */
+          .about-grid, .irrigation-grid, .features-layout { grid-template-columns: 1fr !important; gap: 32px !important; }
+          .about-grid img, .irrigation-grid img { height: auto !important; max-height: 320px !important; border-radius: 16px !important; }
+
+          /* Stat callouts in About */
+          .about-stats { gap: 14px !important; padding: 18px 0 !important; }
+          .about-stats > div { flex: 1 1 28%; }
+
+          /* Why-choose grid */
+          .why-grid { grid-template-columns: 1fr 1fr !important; gap: 10px !important; }
+          .why-card { padding: 20px !important; }
+          .why-card h3 { font-size: 15px !important; }
+          .why-card p { font-size: 12.5px !important; }
+
+          /* Process steps */
+          .process-grid { grid-template-columns: 1fr 1fr !important; gap: 12px !important; }
+          .process-card { padding: 22px 18px !important; }
+
+          /* Testimonials: show only first 3 on mobile for a clean scroll */
+          .testimonials-grid { grid-template-columns: 1fr !important; gap: 14px !important; }
+          .testimonials-grid > *:nth-child(n+4) { display: none !important; }
+          .testimonial-card { padding: 22px !important; }
+
+          /* Irrigation/seasons feature strip */
+          .features-checklist { grid-template-columns: 1fr !important; gap: 10px !important; margin-bottom: 28px !important; }
+
+          /* Final CTA */
+          .hm-final h2 { font-size: clamp(28px, 8vw, 44px) !important; }
+          .hm-final p { font-size: 15px !important; }
+          .hm-final-ctas { flex-direction: column !important; gap: 10px !important; }
+          .hm-final-ctas > * { width: 100% !important; justify-content: center !important; padding: 16px 22px !important; font-size: 14px !important; }
+
+          /* Hide scroll indicator on mobile (redundant) */
+          .hero-scroll { display: none !important; }
+
+          /* Services header: stack eyebrow+copy, center */
+          .services-header { grid-template-columns: 1fr !important; gap: 20px !important; margin-bottom: 36px !important; text-align: center !important; }
+          .services-header .eyebrow { justify-content: center !important; }
+          .services-header h2 { font-size: clamp(28px, 8.5vw, 42px) !important; }
+          .services-header p { font-size: 15px !important; margin: 0 auto !important; max-width: 40ch !important; }
+
+          /* Hero trust row: tighter, smaller separators */
+          .hm-hero-copy .trust-row { justify-content: center !important; gap: 12px !important; font-size: 10.5px !important; }
+          .hm-hero-copy .trust-row > span[style*="opacity"] { display: none !important; }
+
+          /* Process connecting line hidden on mobile — looks bad when stacked */
+          .process-line { display: none !important; }
+          .process-grid { gap: 14px !important; }
+        }
+        @media (max-width: 480px) {
+          .hm-hero-ctas > * { flex: 1 1 100% !important; }
+          .why-grid { grid-template-columns: 1fr !important; }
+          .process-grid { grid-template-columns: 1fr !important; gap: 12px !important; }
+          .about-stats { grid-template-columns: repeat(3, 1fr) !important; gap: 8px !important; }
+          .about-stats > div > div:first-child { font-size: 20px !important; }
+        }
+      `}</style>
+
       {/* ==================================================================
           S1: HERO
           ================================================================== */}
       <section
+        className="hm-hero"
         style={{
           position: "relative",
           minHeight: "100vh",
@@ -111,7 +194,7 @@ export default function HomeClient() {
         }}
       >
         <img
-          src="https://images.unsplash.com/photo-1501520158826-76df880863a3?w=2400&q=85"
+          src="/photos/lawn-aerial-mowing.jpg"
           alt="Aerial view of landscaper mowing a striped green lawn"
           style={{
             position: "absolute",
@@ -148,6 +231,7 @@ export default function HomeClient() {
         />
 
         <div
+          className="hm-hero-inner"
           style={{
             position: "relative",
             zIndex: 2,
@@ -157,8 +241,9 @@ export default function HomeClient() {
             padding: "120px 24px 96px",
           }}
         >
-          <div style={{ maxWidth: 880, animation: "slideUp 1s cubic-bezier(0.4, 0, 0.2, 1) forwards" }}>
+          <div className="hm-hero-copy" style={{ maxWidth: 880, animation: "slideUp 1s cubic-bezier(0.4, 0, 0.2, 1) forwards" }}>
             <div
+              className="hm-hero-tag"
               style={{
                 display: "inline-flex",
                 alignItems: "center",
@@ -212,6 +297,7 @@ export default function HomeClient() {
             </h1>
 
             <div
+              className="hm-type"
               style={{
                 fontSize: "clamp(18px, 2.5vw, 24px)",
                 fontWeight: 500,
@@ -228,7 +314,7 @@ export default function HomeClient() {
                   2000,
                   "Small trees trimmed clean.",
                   2000,
-                  "Seasonal cleanups. Snow removal.",
+                  "Spring wake-ups. Fall leaf haul-outs.",
                   2000,
                 ]}
                 wrapper="span"
@@ -251,7 +337,7 @@ export default function HomeClient() {
               no subs, no runaround, no bad finish. Just a clean yard and a fair price.
             </p>
 
-            <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginBottom: 48 }}>
+            <div className="hm-hero-ctas" style={{ display: "flex", gap: 12, flexWrap: "wrap", marginBottom: 48 }}>
               <Link href="/quote" className="btn btn-accent btn-lg">
                 Get Free Quote
                 <ArrowRight size={18} />
@@ -264,6 +350,7 @@ export default function HomeClient() {
 
             {/* Trust row */}
             <div
+              className="trust-row"
               style={{
                 display: "flex",
                 alignItems: "center",
@@ -332,6 +419,7 @@ export default function HomeClient() {
       <section className="section" style={{ background: "#F7F3EA" }}>
         <div className="container">
           <div
+            className="hm-sec-head services-header"
             style={{
               display: "grid",
               gridTemplateColumns: "1fr 1fr",
@@ -339,7 +427,6 @@ export default function HomeClient() {
               alignItems: "flex-end",
               marginBottom: 64,
             }}
-            className="services-header"
           >
             <ScrollReveal>
               <div className="eyebrow" style={{ marginBottom: 20 }}>What We Do</div>
@@ -365,8 +452,8 @@ export default function HomeClient() {
                   maxWidth: 480,
                 }}
               >
-                Six core services, one owner-operated crew. From weekly mowing to
-                small tree work, debris cleanup, and snow removal — Patriot keeps
+                Five core services, one owner-operated crew. From weekly mowing to
+                small tree work, debris cleanup, and seasonal cleanups — Patriot keeps
                 Twin Ports properties sharp every season.
               </p>
             </ScrollReveal>
@@ -380,7 +467,7 @@ export default function HomeClient() {
             }}
             className="services-grid"
           >
-            {services.map((s, i) => {
+            {services.slice(0, 6).map((s, i) => {
               const Icon = s.icon;
               return (
                 <ScrollReveal key={s.href} delay={i * 60}>
@@ -488,7 +575,7 @@ export default function HomeClient() {
             <ScrollReveal direction="left">
               <div style={{ position: "relative" }}>
                 <img
-                  src="https://images.unsplash.com/photo-1592596293506-62dbe13be8fb?w=1600&q=85"
+                  src="/photos/lawn-aerial-mowing.jpg"
                   alt="Freshly mowed lawn with clean stripes and trimmed edges"
                   style={{
                     width: "100%",
@@ -564,6 +651,7 @@ export default function HomeClient() {
 
               {/* Stat callouts */}
               <div
+                className="about-stats"
                 style={{
                   display: "grid",
                   gridTemplateColumns: "repeat(3, 1fr)",
@@ -888,7 +976,7 @@ export default function HomeClient() {
           >
             <ScrollReveal direction="left">
               <img
-                src="https://images.unsplash.com/photo-1601551818017-8b34a82ef4dd?w=1600&q=85"
+                src="/photos/lawn-green-close.jpg"
                 alt="Manicured green lawn with perfect mowing stripes"
                 style={{
                   width: "100%",
@@ -930,11 +1018,12 @@ export default function HomeClient() {
                 }}
               >
                 Superior summers are short and Superior winters are long. James keeps your
-                property sharp from the first thaw to the last snow — one crew, every season,
+                property sharp from the first spring thaw through the last fall leaf — one crew, every season,
                 no scrambling for a different service every other month.
               </p>
 
               <div
+                className="features-checklist"
                 style={{
                   display: "grid",
                   gridTemplateColumns: "1fr 1fr",
@@ -948,7 +1037,7 @@ export default function HomeClient() {
                   "Debris + branch haul-outs",
                   "Small tree trimming",
                   "Fall leaf cleanup",
-                  "Winter snow removal",
+                  "General yard help",
                 ].map((item) => (
                   <div
                     key={item}
@@ -1025,7 +1114,7 @@ export default function HomeClient() {
               gridTemplateColumns: "repeat(3, 1fr)",
               gap: 24,
             }}
-            className="testimonial-grid"
+            className="testimonials-grid"
           >
             {[
               {
@@ -1065,7 +1154,7 @@ export default function HomeClient() {
               },
               {
                 quote:
-                  "First snow of the year, driveway cleared before I left for work. James just made my whole winter easier.",
+                  "James did our fall cleanup in a single afternoon. Every leaf, every branch, hauled off before winter hit.",
                 name: "Derek P.",
                 city: "Superior, WI",
                 verified: false,
@@ -1275,7 +1364,7 @@ export default function HomeClient() {
           <rect width="100%" height="100%" fill="url(#grid)" />
         </svg>
 
-        <div className="container" style={{ position: "relative", textAlign: "center" }}>
+        <div className="container hm-final" style={{ position: "relative", textAlign: "center" }}>
           <ScrollReveal>
             <div
               className="eyebrow"
@@ -1309,7 +1398,7 @@ export default function HomeClient() {
             >
               Get a free, no-pressure quote from James. Usually back to you within 24 hours.
             </p>
-            <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
+            <div className="hm-final-ctas" style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
               <Link
                 href="/quote"
                 className="btn btn-lg"

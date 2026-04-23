@@ -13,7 +13,6 @@ const services = [
   { href: "/services/debris-removal", label: "Debris Removal" },
   { href: "/services/tree-trimming", label: "Small Tree Trimming" },
   { href: "/services/seasonal-cleanups", label: "Seasonal Cleanups" },
-  { href: "/services/snow-removal", label: "Snow Removal" },
   { href: "/services/general-yard-care", label: "General Yard Care" },
 ];
 

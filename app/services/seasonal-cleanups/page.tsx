@@ -13,8 +13,8 @@ export default function SeasonalCleanupsPage() {
       eyebrow="Spring & Fall Prep"
       title="Seasonal Cleanups."
       tagline="Spring wake-ups and fall leaf haul-outs. Your yard gets properly reset for the season ahead — one visit, full transformation."
-      hero="https://images.unsplash.com/photo-1634316888962-75074307f81c?w=2400&q=85"
-      projectImage="https://images.unsplash.com/photo-1542838132-92c53300491e?w=1600&q=85"
+      hero="/photos/lawn-autumn-rake.jpg"
+      projectImage="/photos/lawn-autumn-rake.jpg"
       projectCaption="Fall cleanup: every leaf and stick hauled off before the first freeze"
       intro={[
         "Superior seasons are hard on a yard. Spring thaw exposes the winter's mess. Fall drops enough leaves to bury a lawn. Without a real seasonal reset, that mess compounds year after year.",
@@ -38,7 +38,7 @@ export default function SeasonalCleanupsPage() {
       related={[
         { title: "Lawn Care", href: "/services/lawn-care" },
         { title: "Debris Removal", href: "/services/debris-removal" },
-        { title: "Snow Removal", href: "/services/snow-removal" },
+        
       ]}
     />
   );

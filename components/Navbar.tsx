@@ -12,7 +12,6 @@ import {
   Trash2,
   TreeDeciduous,
   Leaf,
-  Snowflake,
   Wrench,
 } from "lucide-react";
 
@@ -21,7 +20,6 @@ const services = [
   { href: "/services/debris-removal", label: "Debris Removal", icon: Trash2 },
   { href: "/services/tree-trimming", label: "Small Tree Trimming", icon: TreeDeciduous },
   { href: "/services/seasonal-cleanups", label: "Seasonal Cleanups", icon: Leaf },
-  { href: "/services/snow-removal", label: "Snow Removal", icon: Snowflake },
   { href: "/services/general-yard-care", label: "General Yard Care", icon: Wrench },
 ];
 

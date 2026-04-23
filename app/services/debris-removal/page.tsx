@@ -13,8 +13,8 @@ export default function DebrisRemovalPage() {
       eyebrow="Light Debris Removal"
       title="Debris Removal."
       tagline="Branches, leaves, storm drop, and general yard junk hauled off fast. You don't own a truck and a trailer — we do."
-      hero="https://images.unsplash.com/photo-1542838132-92c53300491e?w=2400&q=85"
-      projectImage="https://images.unsplash.com/photo-1562774053-701939374585?w=1600&q=85"
+      hero="/photos/lawn-autumn-rake.jpg"
+      projectImage="/photos/lawn-autumn-rake.jpg"
       projectCaption="Post-storm branch pile cleared and hauled — one morning, one trip, done"
       intro={[
         "Wisconsin weather drops a lot on your yard — spring branches, summer storm wreckage, fall leaves, winter limbs. Most of it isn't dangerous. All of it makes your property look neglected.",

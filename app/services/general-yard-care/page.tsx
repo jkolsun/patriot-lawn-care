@@ -13,8 +13,8 @@ export default function GeneralYardCarePage() {
       eyebrow="Odd Jobs + General Help"
       title="General Yard Care."
       tagline="The yard stuff you've been meaning to get to. James shows up, does the job, hauls the mess. Simple."
-      hero="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=2400&q=85"
-      projectImage="https://images.unsplash.com/photo-1558904541-efa843a96f01?w=1600&q=85"
+      hero="/photos/lawn-manicured-residential.jpg"
+      projectImage="/photos/lawn-manicured-residential.jpg"
       projectCaption="Not every job fits a category. If it's in your yard, we can probably handle it."
       intro={[
         "Sometimes you just need hands. A fallen fence post, a load of firewood to move, old pavers to pull up, a neglected corner of the yard to bring back to life — nothing that fits into a weekly lawn service but needs doing.",

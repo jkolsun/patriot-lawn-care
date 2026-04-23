@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const areas = [
   {
     city: "Superior",
-    desc: "Our hometown. Weekly mowing, debris haul-outs, small tree trimming, and winter snow removal for Superior properties.",
+    desc: "Our hometown. Weekly mowing, debris haul-outs, and small tree trimming for Superior properties.",
   },
   {
     city: "Duluth, MN",

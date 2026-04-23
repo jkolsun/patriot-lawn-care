@@ -36,8 +36,42 @@ export default function ServicePage({
 }: ServicePageProps) {
   return (
     <>
+      {/* Mobile optimizations */}
+      <style>{`
+        @media (max-width: 768px) {
+          .sp-hero { padding: 120px 0 56px !important; }
+          .sp-hero h1 { font-size: clamp(34px, 9vw, 48px) !important; }
+          .sp-hero .sp-tagline { font-size: 15px !important; }
+          .sp-hero .sp-ctas { flex-direction: column !important; gap: 10px !important; }
+          .sp-hero .sp-ctas > * { width: 100% !important; justify-content: center !important; padding: 14px !important; font-size: 14px !important; }
+
+          .service-layout { grid-template-columns: 1fr !important; gap: 40px !important; }
+
+          .sp-intro h2 { font-size: clamp(26px, 8vw, 38px) !important; }
+          .sp-intro p { font-size: 15.5px !important; }
+
+          .features-grid { grid-template-columns: 1fr !important; gap: 14px !important; }
+          .sp-feature-card { padding: 20px !important; }
+
+          .process-steps { gap: 14px !important; }
+          .sp-process-card { padding: 22px !important; }
+
+          .sp-sidebar { position: static !important; }
+          .sp-sidebar-card { padding: 24px !important; }
+
+          section.section { padding: 48px 0 !important; }
+          .container { padding: 0 18px !important; }
+
+          .related-grid { grid-template-columns: 1fr !important; gap: 12px !important; }
+          .related-card { padding: 22px !important; }
+
+          .sp-project { max-width: 100% !important; }
+        }
+      `}</style>
+
       {/* Hero */}
       <section
+        className="sp-hero"
         style={{
           position: "relative",
           paddingTop: 200,
@@ -83,6 +117,7 @@ export default function ServicePage({
               {title}
             </h1>
             <p
+              className="sp-tagline"
               style={{
                 fontSize: "clamp(16px, 1.8vw, 20px)",
                 color: "#D8CDB1",
@@ -93,7 +128,7 @@ export default function ServicePage({
             >
               {tagline}
             </p>
-            <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
+            <div className="sp-ctas" style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
               <Link href="/quote" className="btn btn-accent btn-lg">
                 Get Free Quote <ArrowRight size={18} />
               </Link>

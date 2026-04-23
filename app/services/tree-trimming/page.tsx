@@ -13,8 +13,8 @@ export default function TreeTrimmingPage() {
       eyebrow="Small Tree + Shrub Care"
       title="Small Tree Trimming."
       tagline="Small trees and shrubs trimmed clean — dead wood cut out, canopies shaped up, the whole pile hauled off. Done in a single visit."
-      hero="https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?w=2400&q=85"
-      projectImage="https://images.unsplash.com/photo-1562026330-c8ebdbb42d23?w=1600&q=85"
+      hero="/photos/lawn-manicured-residential.jpg"
+      projectImage="/photos/lawn-with-mower.jpg"
       projectCaption="Small ornamentals thinned and shaped up — healthier growth next season"
       intro={[
         "Small trees and shrubs need regular attention to stay healthy, stay the right shape, and stay out of your siding, windows, and power lines.",

@@ -62,7 +62,7 @@ const timeline = [
   {
     year: "2024",
     title: "Full-Service Team",
-    desc: "Expanded to cover every Wisconsin season — added seasonal cleanups and snow removal.",
+    desc: "Expanded to cover every Wisconsin season — added full seasonal cleanups and general yard care.",
   },
   {
     year: "2025",
@@ -85,7 +85,7 @@ export default function AboutPage() {
         }}
       >
         <img
-          src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=1920&q=80"
+          src="/photos/lawn-with-mower.jpg"
           alt="Garden path lined with rose bushes and hedges"
           style={{
             position: "absolute",
@@ -171,7 +171,7 @@ export default function AboutPage() {
           >
             <ScrollReveal direction="left">
               <img
-                src="https://images.unsplash.com/photo-1592596293506-62dbe13be8fb?w=1600&q=85"
+                src="/photos/lawn-aerial-mowing.jpg"
                 alt="Freshly cut lawn with clean stripes — Patriot Lawn Care work"
                 style={{
                   width: "100%",
@@ -208,7 +208,7 @@ export default function AboutPage() {
                 matters, and every customer is a neighbor.
               </p>
               <p style={{ fontSize: 17, color: "#3A4658", lineHeight: 1.8, marginBottom: 32 }}>
-                From weekly mowing to debris haul-outs, small tree trimming to winter snow
+                From weekly mowing to debris haul-outs, and small tree trimming through every
                 removal, Patriot is the one-call yard partner keeping Superior properties
                 sharp through every season.
               </p>

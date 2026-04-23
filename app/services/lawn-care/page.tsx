@@ -13,8 +13,8 @@ export default function LawnCarePage() {
       eyebrow="Weekly Lawn Care"
       title="Lawn Care."
       tagline="Weekly or bi-weekly mowing, trimming, edging, and clean blow-off. Sharp stripes, clean finish, and a yard that says you have your property dialed in."
-      hero="https://images.unsplash.com/photo-1592596293506-62dbe13be8fb?w=2400&q=85"
-      projectImage="https://images.unsplash.com/photo-1601551818017-8b34a82ef4dd?w=1600&q=85"
+      hero="/photos/lawn-aerial-mowing.jpg"
+      projectImage="/photos/lawn-green-close.jpg"
       projectCaption="Fresh stripes, sharp edges — the look of a yard that's on a real schedule"
       intro={[
         "A great property starts with a consistent lawn. Weekly or bi-weekly, James keeps your grass cut at the right height for Wisconsin's climate — never scalped, never overgrown, always even.",
@@ -38,7 +38,7 @@ export default function LawnCarePage() {
       related={[
         { title: "Seasonal Cleanups", href: "/services/seasonal-cleanups" },
         { title: "Debris Removal", href: "/services/debris-removal" },
-        { title: "Snow Removal", href: "/services/snow-removal" },
+        { title: "General Yard Care", href: "/services/general-yard-care" },
       ]}
     />
   );
