@@ -78,13 +78,6 @@ const whyChoose = [
   },
 ];
 
-const process = [
-  { n: "01", title: "Call or Text", desc: "Reach out. Tell James what your yard needs — mowing, cleanup, tree work, whatever." },
-  { n: "02", title: "Free Walk-Through", desc: "Quick visit to look at the property, talk options, and lock in honest pricing." },
-  { n: "03", title: "We Handle It", desc: "Clean equipment, careful work, property respected — and cleaned up when we leave." },
-  { n: "04", title: "Ongoing Care", desc: "Weekly, seasonal, or one-off — whatever your yard actually needs through the year." },
-];
-
 export default function HomeClient() {
   return (
     <>
@@ -561,13 +554,13 @@ export default function HomeClient() {
       {/* ==================================================================
           S3: ABOUT PATRIOT'S
           ================================================================== */}
-      <section style={{ background: "#EFE8D6", padding: "112px 0" }}>
+      <section style={{ background: "#EFE8D6", padding: "88px 0" }}>
         <div className="container">
           <div
             style={{
               display: "grid",
               gridTemplateColumns: "1fr 1fr",
-              gap: 80,
+              gap: 64,
               alignItems: "center",
             }}
             className="about-grid"
@@ -579,7 +572,7 @@ export default function HomeClient() {
                   alt="Freshly mowed lawn with clean stripes and trimmed edges"
                   style={{
                     width: "100%",
-                    height: 560,
+                    height: 440,
                     objectFit: "cover",
                     borderRadius: 24,
                   }}
@@ -832,258 +825,6 @@ export default function HomeClient() {
       </section>
 
       {/* ==================================================================
-          S5: PROCESS TIMELINE
-          ================================================================== */}
-      <section style={{ background: "#EFE8D6", padding: "112px 0" }}>
-        <div className="container">
-          <ScrollReveal>
-            <div
-              style={{
-                textAlign: "center",
-                maxWidth: 700,
-                margin: "0 auto 72px",
-              }}
-            >
-              <div className="eyebrow" style={{ justifyContent: "center", marginBottom: 20 }}>
-                How It Works
-              </div>
-              <h2
-                style={{
-                  fontSize: "clamp(32px, 4.5vw, 56px)",
-                  fontWeight: 800,
-                  letterSpacing: "-0.03em",
-                  lineHeight: 1.05,
-                }}
-              >
-                Simple from start
-                <br />
-                <span style={{ color: "#0B1F3A" }}>to finish.</span>
-              </h2>
-            </div>
-          </ScrollReveal>
-
-          <div
-            style={{
-              display: "grid",
-              gridTemplateColumns: "repeat(4, 1fr)",
-              gap: 24,
-              position: "relative",
-            }}
-            className="process-grid"
-          >
-            {/* Connecting line */}
-            <div
-              className="process-line"
-              style={{
-                position: "absolute",
-                top: 40,
-                left: "12.5%",
-                right: "12.5%",
-                height: 2,
-                background: "linear-gradient(to right, transparent, #E6C97C 20%, #E6C97C 80%, transparent)",
-                zIndex: 0,
-              }}
-            />
-
-            {process.map((p, i) => (
-              <ScrollReveal key={p.n} delay={i * 100}>
-                <div
-                  style={{
-                    position: "relative",
-                    zIndex: 1,
-                    textAlign: "center",
-                  }}
-                >
-                  <div
-                    style={{
-                      width: 80,
-                      height: 80,
-                      borderRadius: "50%",
-                      background: "#F7F3EA",
-                      border: "2px solid #0B1F3A",
-                      display: "flex",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      fontSize: 22,
-                      fontWeight: 800,
-                      color: "#0B1F3A",
-                      letterSpacing: "-0.02em",
-                      margin: "0 auto 24px",
-                      boxShadow: "0 12px 24px rgba(5, 14, 31, 0.08)",
-                    }}
-                  >
-                    {p.n}
-                  </div>
-                  <h3
-                    style={{
-                      fontSize: 19,
-                      fontWeight: 700,
-                      marginBottom: 10,
-                      letterSpacing: "-0.02em",
-                    }}
-                  >
-                    {p.title}
-                  </h3>
-                  <p style={{ fontSize: 14, color: "#3A4658", lineHeight: 1.6 }}>{p.desc}</p>
-                </div>
-              </ScrollReveal>
-            ))}
-          </div>
-        </div>
-
-        <style>{`
-          @media (max-width: 900px) {
-            .process-grid { grid-template-columns: 1fr !important; gap: 40px !important; }
-            .process-line { display: none !important; }
-          }
-        `}</style>
-      </section>
-
-      {/* ==================================================================
-          S6: IRRIGATION SPOTLIGHT
-          ================================================================== */}
-      <section
-        style={{
-          background: "linear-gradient(135deg, #050E1F 0%, #0B1F3A 100%)",
-          color: "#FFFFFF",
-          padding: "112px 0",
-          position: "relative",
-          overflow: "hidden",
-        }}
-      >
-        <div
-          style={{
-            position: "absolute",
-            top: 0,
-            left: 0,
-            width: 400,
-            height: 400,
-            borderRadius: "50%",
-            background: "radial-gradient(circle, rgba(199, 163, 82, 0.2) 0%, transparent 70%)",
-            filter: "blur(100px)",
-            pointerEvents: "none",
-          }}
-        />
-        <div className="container" style={{ position: "relative" }}>
-          <div
-            style={{
-              display: "grid",
-              gridTemplateColumns: "1fr 1fr",
-              gap: 80,
-              alignItems: "center",
-            }}
-            className="irrigation-grid"
-          >
-            <ScrollReveal direction="left">
-              <img
-                src="/photos/lawn-green-close.jpg"
-                alt="Manicured green lawn with perfect mowing stripes"
-                style={{
-                  width: "100%",
-                  height: 520,
-                  objectFit: "cover",
-                  borderRadius: 24,
-                  boxShadow: "0 32px 64px rgba(0, 0, 0, 0.3)",
-                }}
-              />
-            </ScrollReveal>
-
-            <ScrollReveal direction="right">
-              <div
-                className="eyebrow"
-                style={{ color: "#E6C97C", marginBottom: 24 }}
-              >
-                Our Specialty
-              </div>
-              <h2
-                style={{
-                  fontSize: "clamp(32px, 4.5vw, 52px)",
-                  fontWeight: 800,
-                  letterSpacing: "-0.03em",
-                  lineHeight: 1.05,
-                  marginBottom: 24,
-                  color: "#FFFFFF",
-                }}
-              >
-                Built for
-                <br />
-                <span style={{ color: "#E6C97C" }}>every Wisconsin season.</span>
-              </h2>
-              <p
-                style={{
-                  fontSize: 17,
-                  color: "#A4ADBE",
-                  lineHeight: 1.75,
-                  marginBottom: 32,
-                }}
-              >
-                Superior summers are short and Superior winters are long. James keeps your
-                property sharp from the first spring thaw through the last fall leaf — one crew, every season,
-                no scrambling for a different service every other month.
-              </p>
-
-              <div
-                className="features-checklist"
-                style={{
-                  display: "grid",
-                  gridTemplateColumns: "1fr 1fr",
-                  gap: 14,
-                  marginBottom: 40,
-                }}
-              >
-                {[
-                  "Weekly mowing + edging",
-                  "Spring yard wake-up",
-                  "Debris + branch haul-outs",
-                  "Small tree trimming",
-                  "Fall leaf cleanup",
-                  "General yard help",
-                ].map((item) => (
-                  <div
-                    key={item}
-                    style={{
-                      display: "flex",
-                      alignItems: "center",
-                      gap: 10,
-                      fontSize: 15,
-                      color: "#D8CDB1",
-                    }}
-                  >
-                    <span
-                      style={{
-                        width: 22,
-                        height: 22,
-                        borderRadius: "50%",
-                        background: "#E6C97C",
-                        color: "#050E1F",
-                        display: "flex",
-                        alignItems: "center",
-                        justifyContent: "center",
-                        flexShrink: 0,
-                      }}
-                    >
-                      <Check size={14} strokeWidth={3} />
-                    </span>
-                    {item}
-                  </div>
-                ))}
-              </div>
-
-              <Link href="/quote" className="btn btn-accent btn-lg">
-                Get a Free Quote <ArrowRight size={18} />
-              </Link>
-            </ScrollReveal>
-          </div>
-        </div>
-
-        <style>{`
-          @media (max-width: 900px) {
-            .irrigation-grid { grid-template-columns: 1fr !important; gap: 48px !important; }
-          }
-        `}</style>
-      </section>
-
-      {/* ==================================================================
           S7: TESTIMONIALS
           ================================================================== */}
       <section className="section" style={{ background: "#F7F3EA" }}>
@@ -1136,27 +877,6 @@ export default function HomeClient() {
                   "He trimmed up our small maples and the yard looks ten times cleaner. Fair price and cleaned up everything before he left.",
                 name: "Rachel M.",
                 city: "Duluth, MN",
-                verified: false,
-              },
-              {
-                quote:
-                  "Honest, on-time, and the price matched the quote exactly. That's all I want from a yard service.",
-                name: "Brandon T.",
-                city: "Hermantown, MN",
-                verified: false,
-              },
-              {
-                quote:
-                  "Did our fall cleanup in a single afternoon — every leaf, every branch gone. Yard was ready for winter the same day.",
-                name: "Amy K.",
-                city: "South Range, WI",
-                verified: false,
-              },
-              {
-                quote:
-                  "James did our fall cleanup in a single afternoon. Every leaf, every branch, hauled off before winter hit.",
-                name: "Derek P.",
-                city: "Superior, WI",
                 verified: false,
               },
             ].map((t, i) => (
@@ -1268,7 +988,7 @@ export default function HomeClient() {
         style={{
           background: "linear-gradient(135deg, #0B1F3A 0%, #050E1F 100%)",
           color: "#FFFFFF",
-          padding: "96px 0",
+          padding: "72px 0",
           position: "relative",
           overflow: "hidden",
         }}
@@ -1340,7 +1060,7 @@ export default function HomeClient() {
       <section
         style={{
           position: "relative",
-          padding: "128px 0",
+          padding: "88px 0",
           overflow: "hidden",
           background: "linear-gradient(135deg, #E6C97C 0%, #C7A352 50%, #14315E 100%)",
         }}
